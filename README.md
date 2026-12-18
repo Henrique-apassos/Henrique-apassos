@@ -2,7 +2,7 @@
 
 Oi! Sou Henrique Passos, estudante de Engenharia da Computação no CIn/UFPE
 
- [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=henrique-apassos&layout=donut&langs_count=10&theme=transparent)](https://github-stats-extended.vercel.app/api/top-langs?username=henrique-apassos&layout=donut&langs_count=10&theme=transparent)
+ [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=henrique-apassos&layout=donut&langs_count=10&theme=transparent&v2)](https://github-stats-extended.vercel.app/api/top-langs?username=henrique-apassos&layout=donut&langs_count=10&theme=transparent)
  <!--- Respositório de stats https://github.com/stats-organization/github-stats-extended --->
 
 ### Minhas Redes:
